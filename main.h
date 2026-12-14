@@ -22,5 +22,7 @@ int (*get_specifier(char s))(va_list);
 int print_char(va_list args);
 int print_string(va_list args);
 int print_percent(va_list args);
+int print_int(va_list args);
+int print_number_rec(unsigned int n);
 
 #endif /* MAIN_H */
